@@ -3,11 +3,12 @@ module github.com/k8s-manifest-kit/renderer-olm-bundle
 go 1.27.5
 
 require (
-	github.com/joelanford/library-olm v0.0.0-20260916202259-94f8bb50ea30
+	github.com/joelanford/library-olm v0.0.0-20261116215131-97d5265e08fa
 	github.com/k8s-manifest-kit/engine v0.2.1-0.20261225200058-eb00e221c12c
 	github.com/k8s-manifest-kit/pkg v0.2.1-0.20261225195939-9c8003813430
 	github.com/onsi/gomega v1.47.5
 	github.com/opencontainers/image-spec v1.1.1
+	github.com/operator-framework/library-olm v0.0.0-20261016191235-9344041c41de
 	go.podman.io/image/v5 v5.42.1
 	k8s.io/apimachinery v0.38.0
 )
@@ -47,7 +48,7 @@ require (
 	github.com/davecgh/go-spew v1.1.2-0.20180830191138-d8f796af33cc // indirect
 	github.com/distribution/reference v0.6.0 // indirect
 	github.com/docker/cli v29.9.0+incompatible // indirect
-	github.com/docker/distribution v2.8.3+incompatible // indirect
+	github.com/docker/distribution v2.8.4-0.20260923142519-db037680f2ac+incompatible // indirect
 	github.com/docker/docker-credential-helpers v0.9.10 // indirect
 	github.com/docker/go-connections v0.8.2 // indirect
 	github.com/docker/go-units v0.5.0 // indirect

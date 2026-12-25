@@ -7,9 +7,9 @@ import (
 	"os"
 
 	registryv1 "github.com/joelanford/library-olm/bundle/registry/v1"
-	"github.com/joelanford/library-olm/image"
-	imagebundle "github.com/joelanford/library-olm/image/bundle"
 	ocispecv1 "github.com/opencontainers/image-spec/specs-go/v1"
+	"github.com/operator-framework/library-olm/image"
+	imagebundle "github.com/operator-framework/library-olm/image/bundle"
 	"go.podman.io/image/v5/docker"
 	"go.podman.io/image/v5/oci/archive"
 	"go.podman.io/image/v5/oci/layout"

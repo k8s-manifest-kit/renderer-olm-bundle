@@ -92,7 +92,7 @@ lint/fix:
 
 .PHONY: vulncheck
 vulncheck:
-	@$(GOVULNCHECK) -format=json ./... | ./hack/vulncheck-allowlist.sh
+	@$(GOVULNCHECK) ./...
 
 .PHONY: check
 check: lint vulncheck
